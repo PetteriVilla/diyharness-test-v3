@@ -1,51 +1,39 @@
-# Implementation Plan: Hello World Node.js App
+# Implementation Plan: Rename TEST.txt to TEST-SERVER.js (Node.js hello world)
 
 ## Feature Description
 
-A minimal Node.js "Hello World" application with a test suite, runnable from the repo root.
+Rename `TEST.txt` to `TEST-SERVER.js` and replace its plain-text content with a valid
+Node.js script that prints `hello world` to stdout using `console.log`.
 
 ## Files to Create or Modify
 
-| File | Action | Purpose |
-|------|--------|---------|
-| `package.json` | Create | npm project config with mocha test runner |
-| `index.js` | Create | Main entry point — exports `hello()`, prints when run directly |
-| `test/index.test.js` | Create | Unit tests for the hello function |
-
-All files go directly in the repo root (`/home/droid-user/github/diyharness-test-v3`),
-with tests in `test/`.
+- **DELETE**: `TEST.txt` — plain text file no longer needed
+- **CREATE**: `TEST-SERVER.js` — Node.js script in repo root
+- **MODIFY**: `README.md` — update file references from TEST.txt → TEST-SERVER.js
+- **MODIFY**: `test/` — update any test that checks for TEST.txt to check TEST-SERVER.js
 
 ## Technology Choices
 
-- **Runtime**: Node.js (no framework needed for hello world)
-- **Test framework**: Mocha — lightweight, runs `test/**/*.test.js`
-- **Assertion library**: Node.js built-in `assert` — no extra dependency
-- **Language**: Plain JavaScript (CommonJS) — no build step required
+- Node.js (already in use; `package.json` present)
+- `console.log` for stdout — idiomatic Node.js, no dependencies needed
+- Mocha test suite (already configured) to verify file existence and content
 
 ## Implementation Steps
 
-1. Create `package.json` with:
-   - `"main": "index.js"`
-   - `"scripts": { "test": "mocha 'test/**/*.test.js' --timeout 10000", "build": "echo 'No build step'" }`
-   - `"devDependencies": { "mocha": "^10.x", "sinon": "^17.x", "nyc": "^15.x" }`
-
-2. Create `index.js`:
-   - Export a `hello()` function that returns `"Hello, World!"`
-   - When run directly (`node index.js`), call `hello()` and print the result via `console.log`
-
-3. Create `test/index.test.js`:
-   - Import `hello` from `../index`
-   - Assert `hello()` returns `"Hello, World!"` (strict equality)
-   - Assert `hello()` returns a string
-   - Assert output includes `"Hello"`
-
-4. Run `npm install` to install mocha and dev dependencies.
-
-5. Verify `npm test` passes and `node index.js` prints `Hello, World!`.
+1. Remove `TEST.txt` from the working tree and git index (`git rm TEST.txt`)
+2. Create `TEST-SERVER.js` in the repo root with content:
+   ```js
+   console.log('hello world');
+   ```
+3. Update `README.md` to reference `TEST-SERVER.js` instead of `TEST.txt`
+4. Update any Mocha tests in `test/` that reference `TEST.txt` to target `TEST-SERVER.js`
+5. Run `npm test` to confirm the green suite
+6. Commit all changes
 
 ## Acceptance Criteria
 
-- [x] `node index.js` prints `Hello, World!` to stdout
-- [x] `npm test` exits with code 0 (all 3 tests pass)
-- [x] `npm run build` exits with code 0 (no build errors)
-- [x] No source files outside the repo root (tests in `test/`, source at root)
+- `TEST.txt` does not exist in the repository
+- `TEST-SERVER.js` exists in the repository root
+- Running `node TEST-SERVER.js` prints `hello world`
+- `npm test` passes with no failures
+- `README.md` and test files reference `TEST-SERVER.js`, not `TEST.txt`

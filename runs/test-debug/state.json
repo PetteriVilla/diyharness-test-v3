@@ -1,0 +1,35 @@
+{
+  "run_id": "test-debug",
+  "workflow": "feature",
+  "variant": "micro",
+  "branch": "feature/test",
+  "status": "running",
+  "current_stage": "coder",
+  "started_at": "2026-12-21T05:23:15Z",
+  "last_updated": "2026-12-21T05:25:41Z",
+  "stages": {
+    "project": "done",
+    "planner": "done",
+    "tester_red": "done",
+    "coder": "running",
+    "tester_green": "done",
+    "e2e": "pending",
+    "security": "pending",
+    "verifier": "pending",
+    "docs": "pending",
+    "github": "pending"
+  },
+  "loops": {
+    "tester": 1,
+    "security": 0,
+    "e2e": 0,
+    "verifier": 0
+  },
+  "blocked_reason": null,
+  "artifacts": {
+    "plan_path": "/home/droid-user/github/diyharness-test-v3/runs/test-debug/plan.md",
+    "summary_path": null,
+    "pr_url": null,
+    "repo_path": "/home/droid-user/github/diyharness-test-v3"
+  }
+}
