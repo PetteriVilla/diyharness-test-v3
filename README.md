@@ -54,21 +54,25 @@ helloName('Alice'); // "Hello, Alice!"
 helloName();        // throws Error: name is required
 ```
 
+## Files
+
+### `TEST-SERVER.js`
+
+A standalone Node.js script in the repository root that prints `hello world` to stdout:
+
+```bash
+node TEST-SERVER.js
+# hello world
+```
+
 ## Project structure
 
 ```
 .
-├── index.js          # Main module
-├── TEST.txt          # Static text file containing "hello world"
+├── index.js              # Main module (hello / helloName exports)
+├── TEST-SERVER.js        # Node.js script: console.log('hello world')
 ├── package.json
 └── test/
-    └── index.test.js # Mocha unit tests
-```
-
-## TEST.txt
-
-A plain text file in the repository root containing exactly:
-
-```
-hello world
+    ├── index.test.js           # Unit tests for index.js
+    └── renameToServerJs.test.js # Tests for TEST-SERVER.js
 ```
