@@ -1,0 +1,35 @@
+{
+  "run_id": "job-3c74eed4e17d",
+  "workflow": "feature",
+  "variant": "micro",
+  "branch": "feature/luodaan-hello-world-nodejs-app",
+  "status": "done",
+  "current_stage": "none",
+  "started_at": "2026-12-21T04:58:43Z",
+  "last_updated": "2026-12-21T05:46:20Z",
+  "stages": {
+    "project": "done",
+    "planner": "done",
+    "tester_red": "done",
+    "coder": "done",
+    "tester_green": "done",
+    "e2e": "done",
+    "security": "done",
+    "verifier": "done",
+    "docs": "done",
+    "github": "done"
+  },
+  "loops": {
+    "tester": 2,
+    "security": 0,
+    "e2e": 0,
+    "verifier": 0
+  },
+  "artifacts": {
+    "plan_path": "/home/droid-user/github/diyharness-test-v3/runs/job-3c74eed4e17d/plan.md",
+    "summary_path": "/home/droid-user/github/diyharness-test-v3/runs/job-3c74eed4e17d/summary.md",
+    "pr_url": null,
+    "repo_path": "/home/droid-user/github/diyharness-test-v3",
+    "docs_summary_path": "/home/droid-user/github/diyharness-test-v3/runs/job-3c74eed4e17d/summary.md"
+  }
+}

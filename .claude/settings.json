@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(**)",
+      "Edit(/tmp/*)",
+      "Bash(*)",
+      "Read(**)",
+      "MultilineEdit(**)"
+    ]
+  },
+  "blockReadsOutsideWorkingDirectories": false
+}
