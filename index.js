@@ -1,7 +1,7 @@
 'use strict';
 
 function hello() {
-  // TODO: implement
+  return 'Hello, World!';
 }
 
 module.exports = { hello };
