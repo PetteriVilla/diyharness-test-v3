@@ -1,3 +1,6 @@
 {"ts":"2026-12-21T05:03:40Z","assignee":"tester","event":"START","input":{"phase":"RED","fix_loop_count":0},"notes":""}
 {"ts":"2026-12-21T05:04:22Z","assignee":"tester","event":"PROGRESS","notes":"RED: 3 tests written, 3 fail with assertion errors (index.js stub returns undefined)"}
 {"ts":"2026-12-21T05:04:22Z","assignee":"tester","event":"END","status":"success","output":{"phase":"RED","tests_total":3,"tests_pass":0,"tests_fail":3,"fix_loop_count":0},"duration_s":60,"notes":"3 tests written, all failing with assertion errors — ready for coder handoff"}
+{"ts":"2026-12-21T05:19:37Z","assignee":"tester","event":"START","input":{"phase":"RED","fix_loop_count":0},"notes":"Re-run: prior RED done, impl exists, adding new failing tests for helloName"}
+{"ts":"2026-12-21T05:20:00Z","assignee":"tester","event":"PROGRESS","notes":"RED: 4 new tests for helloName, 3 fail — TypeError: helloName is not a function"}
+{"ts":"2026-12-21T05:20:00Z","assignee":"tester","event":"END","status":"success","output":{"phase":"RED","tests_total":7,"tests_pass":4,"tests_fail":3,"fix_loop_count":0},"duration_s":30,"notes":"RED phase: 3 failing tests for helloName — ready for coder handoff"}

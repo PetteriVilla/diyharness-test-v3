@@ -21,3 +21,29 @@ describe('hello', () => {
     assert.ok(hello().includes('Hello'));
   });
 });
+
+describe('helloName', () => {
+  let helloName;
+
+  beforeEach(() => {
+    delete require.cache[require.resolve('../index')];
+    helloName = require('../index').helloName;
+  });
+
+  it('returns "Hello, Alice!" when given "Alice"', () => {
+    assert.strictEqual(helloName('Alice'), 'Hello, Alice!');
+  });
+
+  it('returns a string', () => {
+    assert.strictEqual(typeof helloName('World'), 'string');
+  });
+
+  it('uses the provided name in the output', () => {
+    const name = 'Bob';
+    assert.ok(helloName(name).includes(name));
+  });
+
+  it('throws when no name provided', () => {
+    assert.throws(() => helloName(), /name/i);
+  });
+});
