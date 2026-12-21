@@ -1,0 +1,16 @@
+{
+  "name": "diyharness-test-v3",
+  "version": "1.0.0",
+  "description": "Hello World Node.js app",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha 'test/**/*.test.js' --timeout 10000",
+    "test:coverage": "nyc mocha 'test/**/*.test.js' --timeout 10000",
+    "build": "echo 'No build step'"
+  },
+  "devDependencies": {
+    "mocha": "^10.4.0",
+    "sinon": "^17.0.1",
+    "nyc": "^15.1.0"
+  }
+}
