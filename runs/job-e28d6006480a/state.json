@@ -1,0 +1,36 @@
+{
+  "run_id": "job-e28d6006480a",
+  "workflow": "feature",
+  "variant": "micro",
+  "branch": "feature/add-test-txt-with-hello-world",
+  "status": "running",
+  "current_stage": "github",
+  "started_at": "2026-12-21T06:08:11Z",
+  "last_updated": "2026-12-21T06:11:59Z",
+  "stages": {
+    "project": "done",
+    "planner": "done",
+    "tester_red": "done",
+    "coder": "done",
+    "tester_green": "done",
+    "e2e": "pending",
+    "security": "pending",
+    "verifier": "done",
+    "docs": "done",
+    "github": "running"
+  },
+  "loops": {
+    "tester": 1,
+    "security": 0,
+    "e2e": 0,
+    "verifier": 0
+  },
+  "blocked_reason": null,
+  "artifacts": {
+    "plan_path": "/home/droid-user/github/diyharness-test-v3/runs/job-e28d6006480a/plan.md",
+    "summary_path": "/home/droid-user/github/diyharness-test-v3/runs/job-e28d6006480a/summary.md",
+    "pr_url": null,
+    "repo_path": "/home/droid-user/github/diyharness-test-v3",
+    "docs_summary_path": "/home/droid-user/github/diyharness-test-v3/runs/job-e28d6006480a/summary.md"
+  }
+}
