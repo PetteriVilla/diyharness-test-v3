@@ -3,10 +3,10 @@
   "workflow": "feature",
   "variant": "micro",
   "branch": "feature/rename-test-txt-to-test-server-js-and-co",
-  "status": "running",
-  "current_stage": "github",
+  "status": "done",
+  "current_stage": "none",
   "started_at": "2026-12-21T06:19:07Z",
-  "last_updated": "2026-12-21T06:24:53Z",
+  "last_updated": "2026-12-21T06:25:22Z",
   "stages": {
     "project": "done",
     "planner": "done",
@@ -17,7 +17,7 @@
     "security": "pending",
     "verifier": "done",
     "docs": "done",
-    "github": "running"
+    "github": "done"
   },
   "loops": {
     "tester": 1,
@@ -29,7 +29,7 @@
   "artifacts": {
     "plan_path": "/home/droid-user/github/diyharness-test-v3/runs/job-58a4616dfd5b/plan.md",
     "summary_path": "/home/droid-user/github/diyharness-test-v3/runs/job-58a4616dfd5b/summary.md",
-    "pr_url": null,
+    "pr_url": "https://github.com/PetteriVilla/diyharness-test-v3/pull/2",
     "log_path": "/home/droid-user/github/diyharness/.claude/jobs/running/job-58a4616dfd5b.log",
     "repo_path": "/home/droid-user/github/diyharness-test-v3",
     "docs_summary_path": "/home/droid-user/github/diyharness-test-v3/runs/job-58a4616dfd5b/summary.md"
