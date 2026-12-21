@@ -1,0 +1,36 @@
+{
+  "run_id": "job-58a4616dfd5b",
+  "workflow": "feature",
+  "variant": "micro",
+  "branch": "feature/rename-test-txt-to-test-server-js-and-co",
+  "status": "running",
+  "current_stage": "tester_red",
+  "started_at": "2026-12-21T06:19:07Z",
+  "last_updated": "2026-12-21T06:20:51Z",
+  "stages": {
+    "project": "done",
+    "planner": "done",
+    "tester_red": "running",
+    "coder": "pending",
+    "tester_green": "pending",
+    "e2e": "pending",
+    "security": "pending",
+    "verifier": "pending",
+    "docs": "pending",
+    "github": "pending"
+  },
+  "loops": {
+    "tester": 0,
+    "security": 0,
+    "e2e": 0,
+    "verifier": 0
+  },
+  "blocked_reason": null,
+  "artifacts": {
+    "plan_path": "/home/droid-user/github/diyharness-test-v3/runs/job-58a4616dfd5b/plan.md",
+    "summary_path": null,
+    "pr_url": null,
+    "log_path": "/home/droid-user/github/diyharness/.claude/jobs/running/job-58a4616dfd5b.log",
+    "repo_path": "/home/droid-user/github/diyharness-test-v3"
+  }
+}
