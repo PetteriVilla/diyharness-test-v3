@@ -59,7 +59,16 @@ helloName();        // throws Error: name is required
 ```
 .
 ├── index.js          # Main module
+├── TEST.txt          # Static text file containing "hello world"
 ├── package.json
 └── test/
     └── index.test.js # Mocha unit tests
+```
+
+## TEST.txt
+
+A plain text file in the repository root containing exactly:
+
+```
+hello world
 ```
