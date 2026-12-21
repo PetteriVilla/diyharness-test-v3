@@ -3,14 +3,15 @@
 ## Feature Description
 
 A minimal Node.js "Hello World" application with a test suite, runnable from the repo root.
+Includes `hello()` and `helloName(name)` functions with full unit test coverage.
 
 ## Files to Create or Modify
 
 | File | Action | Purpose |
 |------|--------|---------|
 | `package.json` | Create | npm project config with mocha test runner |
-| `index.js` | Create | Main entry point — exports `hello()`, prints when run directly |
-| `test/index.test.js` | Create | Unit tests for the hello function |
+| `index.js` | Create | Main entry point — exports `hello()` and `helloName()`, prints when run directly |
+| `test/index.test.js` | Create | Unit tests for hello and helloName functions |
 
 All files go directly in the repo root (`/home/droid-user/github/diyharness-test-v3`),
 with tests in `test/`.
@@ -31,13 +32,12 @@ with tests in `test/`.
 
 2. Create `index.js`:
    - Export a `hello()` function that returns `"Hello, World!"`
+   - Export a `helloName(name)` function that returns `"Hello, <name>!"` and throws if name is missing
    - When run directly (`node index.js`), call `hello()` and print the result via `console.log`
 
 3. Create `test/index.test.js`:
-   - Import `hello` from `../index`
-   - Assert `hello()` returns `"Hello, World!"` (strict equality)
-   - Assert `hello()` returns a string
-   - Assert output includes `"Hello"`
+   - Test `hello()`: returns `"Hello, World!"`, is a string, includes `"Hello"`
+   - Test `helloName()`: returns correct greeting, is a string, includes the name, throws without argument
 
 4. Run `npm install` to install mocha and dev dependencies.
 
@@ -46,6 +46,8 @@ with tests in `test/`.
 ## Acceptance Criteria
 
 - [x] `node index.js` prints `Hello, World!` to stdout
-- [x] `npm test` exits with code 0 (all 3 tests pass)
+- [x] `npm test` exits with code 0 (all 7 tests pass)
 - [x] `npm run build` exits with code 0 (no build errors)
 - [x] No source files outside the repo root (tests in `test/`, source at root)
+- [x] `helloName('Alice')` returns `"Hello, Alice!"`
+- [x] `helloName()` throws an error mentioning "name"
