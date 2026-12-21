@@ -47,3 +47,32 @@ describe('helloName', () => {
     assert.throws(() => helloName(), /name/i);
   });
 });
+
+describe('helloNames', () => {
+  let helloNames;
+
+  beforeEach(() => {
+    delete require.cache[require.resolve('../index')];
+    helloNames = require('../index').helloNames;
+  });
+
+  it('greets a single name in an array', () => {
+    assert.strictEqual(helloNames(['Alice']), 'Hello, Alice!');
+  });
+
+  it('greets multiple names separated by comma and space', () => {
+    assert.strictEqual(helloNames(['Alice', 'Bob']), 'Hello, Alice and Bob!');
+  });
+
+  it('returns a string', () => {
+    assert.strictEqual(typeof helloNames(['World']), 'string');
+  });
+
+  it('throws when given an empty array', () => {
+    assert.throws(() => helloNames([]), /names/i);
+  });
+
+  it('throws when not given an array', () => {
+    assert.throws(() => helloNames('Alice'), /array/i);
+  });
+});
